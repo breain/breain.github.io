@@ -19,4 +19,4 @@ I got a Canakit from Amazon to start off with and after receiving it did a fresh
 
 Next was a classic, setting up a Minecraft server to play with friends. This was relatively basic, but led to learning a lot about tunneling and reverse proxies! Learning workarounds and the many different ways people use to connect multiple computers to one server safely and securely was also part of it. 
 
-There is much to do with the raspberry pi which I haven't touched yet and I hope to learn more with it as time goes by! 
+There is much to do with the raspberry pi which I haven't touched yet and I hope to learn more with it as time goes by! My next usage of the Raspi will be for more serious applications and with a whole lot more memory than the 128GB mini ssd provided with the Canakit. 
