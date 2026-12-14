@@ -4,9 +4,10 @@ type: essay
 title: "Patterns and Reflections"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-13
-published: false
+published: true
 labels:
   - AI
+  - Reflections
   - ICS314
 ---
 
