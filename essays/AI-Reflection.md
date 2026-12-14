@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Patterns and Reflections"
+title: "AI: Good or Bad?"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-13
 published: true
@@ -100,7 +100,7 @@ For shorter assignments like the earlier TypeScript homeworks, I did not use AI.
 
 However for the ICS 314 project documentation of what every page does can get tedious. Our team [homepage](https://consonant-soup.github.io/) details everything our project can do and more. AI is beneficial in that regard as it misses less functionality than what human may miss.
 
-## 13. Quality assurance e.g. “What’s wrong with this code <code here>” or “Fix the ESLint errors in <code here>”
+## 13. Quality assurance e.g. “What’s wrong with this code” or “Fix the ESLint errors in that code”
 
 Using AI for quality assurance can be difficult. Simply writing "fix this" can lead to cascading problems down the line. It is important to remember that AI cannot read minds. 
 
