@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Study Spotta"
+title: "Study Spottah"
 date: 2026-11-04
 published: false
 labels:
