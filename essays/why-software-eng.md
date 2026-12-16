@@ -4,7 +4,7 @@ type: essay
 title: "The Path of a Software Engineer"
 # All dates must be YYYY-MM-DD format!
 date: 2026-09-10
-published: true
+published: false
 labels:
   - Software Engineering
   - Learning
