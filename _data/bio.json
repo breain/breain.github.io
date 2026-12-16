@@ -18,7 +18,7 @@
     { "name": "Computer Science" },
     { "name": "Cyber Security" },
     { "name": "Game Design" },
-    { "name": "Reading Novels" },
+    { "name": "Reading Novels" }
   ],
   "skills": [
     {
@@ -87,6 +87,12 @@
       "date": "2023",
       "awarder": "Roosevelt High School",
       "summary": "a formal award given to high school graduates who show high proficiency in English and at least one other world language, Japanese in my case."
+    },
+    {
+      "title": "2026 ICPC Pacific Northwest Region Hawaii Division 1 Champion",
+      "date": "2026",
+      "awarder": "ICPC",
+      "summary": "An award to the team who came in first place for the ICPC Pacific Northwest regionals for the Hawaii location."
     }
   ],
   "references": [
