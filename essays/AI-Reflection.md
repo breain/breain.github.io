@@ -52,7 +52,7 @@ On the topic of doing things right, the essays in ICS 314 call for not using AI 
 
 My final project was Study Spottah, a University of Hawaii at Manoa website to help find study spots that fit any kinds of needs while also being able to set up study sessions. This was a big project for ICS314 and thusly required lots of attention. 
 
-I would use AI to help understand the harder to understand parts of things like Vercel and Prisma. As they are big tools that have many uses, it can be hard to find out what it can do exactly. 
+I would use AI to help understand the harder to understand parts of things like Vercel and Prisma. As they are big tools that have many uses, it can be hard to find out what it can do exactly.
 
 Examples of AI usage in the code would be to help implement playwright availability tests for each and every page. More menial tasks like these are what AI is perfect for.
 
